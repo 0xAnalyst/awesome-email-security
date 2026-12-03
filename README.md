@@ -76,6 +76,7 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [DMARC Report Parser](https://github.com/domainaware/parsedmarc) - DMARC Report Parser.
 * [DMARC Report Parser](https://github.com/emalderson/ThePhish) - ThePhish is an automated phishing email analysis tool based on TheHive, Cortex and MISP.
 * [NetworkWhois Email Validator](https://networkwhois.com/email-validator) - Validate MX, SPF, DKIM, DMARC and get a score with actionable recommendations.
+* [dmarc-report-parser](https://github.com/siw919/dmarc-report-parser) - Command-line DMARC aggregate (rua) report reader for .xml, .gz and .zip files, with text, JSON or CSV output. Python standard library only.
 
 ## Reading
 ### Books
