@@ -65,6 +65,7 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [Microsoft MHA](https://mha.azurewebsites.net/) - Microsoft Email Header Analysis.
 * [MxToolBox MHA](https://mxtoolbox.com/EmailHeaders.aspx) - MxToolBox Email Header Analyzer.
 * [CyberDefenders MHA](https://github.com/cyberdefenders/email-header-analyzer) - Excellent Email Header Analyzer that can be deployed locally.
+* [acidripp.com Email Header Analyzer](https://cybersecurity.acidripp.com/en/tools/email-header-analyzer/) - Free browser-based tool that summarizes mail routing and the receiving server’s SPF, DKIM, and DMARC results without uploading pasted headers.
 
 ### DMARC Reports Analysis
 * [MxToolBox DMARC Report Analyzer](https://mxtoolbox.com/DmarcReportAnalyzer.aspx) - MxToolBox DMARC Report Analyzer.
