@@ -76,6 +76,7 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [DMARC Report Parser](https://github.com/domainaware/parsedmarc) - DMARC Report Parser.
 * [DMARC Report Parser](https://github.com/emalderson/ThePhish) - ThePhish is an automated phishing email analysis tool based on TheHive, Cortex and MISP.
 * [NetworkWhois Email Validator](https://networkwhois.com/email-validator) - Validate MX, SPF, DKIM, DMARC and get a score with actionable recommendations.
+* [Zestify DMARC & SPF Record Generator](https://zestify7.online/dmarc-spf-record-generator/) - Client-side DMARC and SPF DNS TXT record generator with RFC 7208 10-lookup validation and 255-character checks.
 
 ## Reading
 ### Books
