@@ -77,6 +77,9 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [DMARC Report Parser](https://github.com/emalderson/ThePhish) - ThePhish is an automated phishing email analysis tool based on TheHive, Cortex and MISP.
 * [NetworkWhois Email Validator](https://networkwhois.com/email-validator) - Validate MX, SPF, DKIM, DMARC and get a score with actionable recommendations.
 
+### Email Authentication & Transport Checkers
+* [DNS Clinic](https://www.dnsclinic.com/) - Free DNS operator toolkit for email security: SPF/DKIM/DMARC, MTA-STS, SMTP DANE/TLSA, plus deploy helpers that turn live checks into records you can publish (CAA, DNSSEC, DANE rollover, OpenPGP/WKD, security.txt). RFC-backed knowledge base. No signup required for the public tools.
+
 ## Reading
 ### Books
 * [Email Security: Attack and Defence](https://leanpub.com/emailsecattackanddefence) - A book on Email Security.
