@@ -71,6 +71,7 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [Open Source DMARC Report Analyzer](https://github.com/userjack6880/Open-DMARC-Analyzer) - Open Source DMARC Report Analyzer. 
 
 ### Commercial Email Security Tools
+* [HailBytes DMARC, SPF & DKIM Checker](https://hailbytes.com/tools/dmarc-checker/) - Free web check that grades a domain's SPF, DKIM and DMARC, shows spoofing risk and gives per-record fixes.
 ### Open Source Email Security Tools
 * [DMARC Record Analyzer](https://github.com/cisagov/trustymail) - CISA SPF/DMARC Record Analyzer.
 * [DMARC Report Parser](https://github.com/domainaware/parsedmarc) - DMARC Report Parser.
