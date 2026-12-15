@@ -59,12 +59,14 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 ### Email Content Analysis for Phishing Detection
 * [Sublime Rules](https://github.com/sublime-security/sublime-rules) - Sublime Security Open Source Detection Rules.
 * [Phishing Detection Keywords](https://github.com/0xAnalyst/Awesome-Email-Security/blob/main/PhishingKeywords) - Phishing Detection Keywords to check for.
+* [EmpowSec Suspicious Email Analyzer](https://www.empowsec.com/en/tools/suspicious-email-analyzer) - Free, no sign-up check of a pasted email for phishing red flags: urgency, credential requests, payment changes, suspicious links, QR codes and risky attachments.
 
 ## Tools
 ### Email Header Analysis
 * [Microsoft MHA](https://mha.azurewebsites.net/) - Microsoft Email Header Analysis.
 * [MxToolBox MHA](https://mxtoolbox.com/EmailHeaders.aspx) - MxToolBox Email Header Analyzer.
 * [CyberDefenders MHA](https://github.com/cyberdefenders/email-header-analyzer) - Excellent Email Header Analyzer that can be deployed locally.
+* [EmpowSec Email Header Analyzer](https://www.empowsec.com/en/tools/email-header-analyzer) - Free, no sign-up email header analyzer that shows SPF, DKIM and DMARC results and traces the routing path.
 
 ### DMARC Reports Analysis
 * [MxToolBox DMARC Report Analyzer](https://mxtoolbox.com/DmarcReportAnalyzer.aspx) - MxToolBox DMARC Report Analyzer.
