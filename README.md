@@ -76,6 +76,8 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [DMARC Report Parser](https://github.com/domainaware/parsedmarc) - DMARC Report Parser.
 * [DMARC Report Parser](https://github.com/emalderson/ThePhish) - ThePhish is an automated phishing email analysis tool based on TheHive, Cortex and MISP.
 * [NetworkWhois Email Validator](https://networkwhois.com/email-validator) - Validate MX, SPF, DKIM, DMARC and get a score with actionable recommendations.
+* [2026 YC B2B Email Infrastructure & DNS Security Study (n=1,371)](https://github.com/sendtestlab/yc-b2b-email-dns-study-2026) - Open CC BY 4.0 domain-level CSV dataset and MIT Node.js audit script measuring MX, SPF duplicate-record permerrors, DMARC enforcement, inline security gateways, and BIMI across 1,371 active YC B2B startups.
+* [SendTestLab Cold-Email Domain Checker](https://sendtestlab.com/cold-email-domain-checker/) - Free zero-storage DoH diagnostic tool for recursive SPF 10-lookup limits, DMARC, custom DKIM selectors, DNS-only MTA-STS, and BIMI.
 
 ## Reading
 ### Books
