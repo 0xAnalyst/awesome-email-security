@@ -76,6 +76,7 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [DMARC Report Parser](https://github.com/domainaware/parsedmarc) - DMARC Report Parser.
 * [DMARC Report Parser](https://github.com/emalderson/ThePhish) - ThePhish is an automated phishing email analysis tool based on TheHive, Cortex and MISP.
 * [NetworkWhois Email Validator](https://networkwhois.com/email-validator) - Validate MX, SPF, DKIM, DMARC and get a score with actionable recommendations.
+* [Inbox Preflight Starter](https://github.com/dodamyofficial/inbox-preflight) - MIT-licensed Python CLI that audits SPF, DKIM, DMARC and MX records from DNS (8 core checks, recursive SPF lookup counting).
 
 ## Reading
 ### Books
