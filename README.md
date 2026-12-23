@@ -59,6 +59,7 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 ### Email Content Analysis for Phishing Detection
 * [Sublime Rules](https://github.com/sublime-security/sublime-rules) - Sublime Security Open Source Detection Rules.
 * [Phishing Detection Keywords](https://github.com/0xAnalyst/Awesome-Email-Security/blob/main/PhishingKeywords) - Phishing Detection Keywords to check for.
+* [Phishing Email Checker](https://secure-os.org/phishing-email-checker/) - Paste a raw email (headers and body) and get a risk score from sender/display-name mismatch, look-alike link domains, urgency and credential-request language, and SPF/DKIM/DMARC results. Runs entirely client-side, nothing is uploaded.
 
 ## Tools
 ### Email Header Analysis
