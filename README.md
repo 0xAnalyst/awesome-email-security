@@ -70,6 +70,9 @@ A curated list of awesome resources related to enhancing your enterprise Email S
 * [MxToolBox DMARC Report Analyzer](https://mxtoolbox.com/DmarcReportAnalyzer.aspx) - MxToolBox DMARC Report Analyzer.
 * [Open Source DMARC Report Analyzer](https://github.com/userjack6880/Open-DMARC-Analyzer) - Open Source DMARC Report Analyzer. 
 
+### Email Authentication Testing
+* [check.adbtd](https://check.adbtd.com) - Free, no-signup test: send a real email to a one-time address and see its SPF, DKIM, DMARC and ARC results, MTA-STS and TLS-RPT records, reverse DNS and blocklist status, with a fix for each problem.
+
 ### Commercial Email Security Tools
 ### Open Source Email Security Tools
 * [DMARC Record Analyzer](https://github.com/cisagov/trustymail) - CISA SPF/DMARC Record Analyzer.
